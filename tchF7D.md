@@ -1,6 +1,6 @@
 # methods:
 ## init(480, 272)  
-initialze of module  
+initialze of touch panel.  
 ## get_gesture_id()  
 get gesture ID.  
 Perhaps, doesn't work. It may work on early F7disco.  
