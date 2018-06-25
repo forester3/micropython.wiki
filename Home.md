@@ -9,7 +9,7 @@ LCD module is named **lcdF7D**
 It is first LCD module using upstream/master tag v1.9.4.  
 The reference of the ported BSP driver can be found here:
 https://os.mbed.com/teams/ST/code/BSP_DISCO_F746NG/docs/tip/stm32746g__discovery__lcd_8c.html  
-The lcd module contains every function call the above  except static and weak funtion.  
+The lcd module contains every function call the above except static and weak funtions.  
 And uint32_t ARGB argument is split, you prepare separate arguments for A, R, G and B.  
 ### Second tag name is **v0.4.0-f7dlcd**.  
 New touch panel module is added, it is named **tchF7D**.  
