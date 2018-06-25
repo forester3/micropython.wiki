@@ -8,9 +8,9 @@ First tag name is **v0.3.0-lcdF7D**.
 LCD module is named **lcdF7D**  
 It is first LCD module with upstream/master tag v1.9.4.  
 
-Second tag name is **v0.40-f7dlcd**.  
-It contains new touch panel module too, named **tchF7D** module.  
-Details for tchF7D module is found here:https://github.com/forester3/micropython/wiki/tchF7D
+Second tag name is **v0.4.0-f7dlcd**.  
+It contains new touch panel module too, named **tchF7D**.  
+**tchF7D** module feature can be found here:https://github.com/forester3/micropython/wiki/tchF7D
 
 ### branch: stm32-ethrenet-F7DISC  
 At first, please read [README.md](https://github.com/forester3/micropython/blob/stm32-ethernet-F7DISC/README.md) in this branch.  
