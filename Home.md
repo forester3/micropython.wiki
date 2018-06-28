@@ -4,7 +4,7 @@ stm32-ethrenet-F7DISC
 f7disc-lcd  
 
 ## branch: f7disc-lcd  
-### First tag name is **v0.3.0-lcdF7D**.  
+#### First tag name is **v0.3.0-lcdF7D**.  
 LCD module is named **lcdF7D**  
 It is first LCD module using upstream/master tag v1.9.4.  
 The reference of the ported BSP driver can be found here:
@@ -14,6 +14,9 @@ And uint32_t ARGB argument is split, you prepare separate arguments for A, R, G 
 ### Second tag name is **v0.4.0-f7dlcd**.  
 New touch panel module is added, it is named **tchF7D**.  
 **tchF7D** module feature can be found here:https://github.com/forester3/micropython/wiki/tchF7D
+
+### Latest in this branch
+Add scroll(dx,dy) function likes framebuf.scroll in lcdF7D module.
 
 ## branch: stm32-ethrenet-F7DISC  
 At first, please read [README.md](https://github.com/forester3/micropython/blob/stm32-ethernet-F7DISC/README.md) in this branch.  
