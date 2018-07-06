@@ -11,7 +11,7 @@ BSP driver has some probrem, so you try to use carefully this module.
 ### Latest in this branch
 
 **lcdF7D** module feature can be found here: https://github.com/forester3/micropython/wiki/lcdF7D  
-Update ** clear(), set_text_color(), set_back_color()** and **draw_pixel()** methods  
+Update **clear(), set_text_color(), set_back_color()** and **draw_pixel()** methods  
 Add **scroll**(dx,dy) methods likes framebuf.scroll in lcdF7D module.
 
 ### Second tag name is **v0.4.0-f7dlcd**.  
